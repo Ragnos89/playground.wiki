@@ -14,6 +14,7 @@
 - [Array and Objects Destructionnation](https://hacks.mozilla.org/2015/05/es6-in-depth-destructuring/)
 - Difference between`null` and `undefined`
 - Rest and spread operators
+- shallow copy and deep copy
 - JS Event Loop (how it works and what do we need it for)
 - What is JSON and how to read data from it?
 
